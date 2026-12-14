@@ -1,6 +1,6 @@
 <div align="center">
 
-# V2rayNg PC 1.0.1
+# V2rayNg PC 1.0.2
 
 </div>
 
@@ -18,7 +18,7 @@
 
 </div>
 
-Version **1.0.1** of V2rayNg PC — the Android **v2rayNG** client ported to Windows, with the same interface and the same features, plus TUN mode, a system proxy, a strict ping test, IP and country flags, 8 languages and the latest **Xray** core.
+Version **1.0.2** of V2rayNg PC — the Android **v2rayNG** client ported to Windows, with the same interface and the same features, plus TUN mode, a system proxy, a strict ping test, IP and country flags, 8 languages and the latest **Xray** core.
 
 <div align="center">
 
@@ -51,8 +51,8 @@ Version **1.0.1** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 | File | Best for |
 | :---: | :---: |
-| `V2rayNg-PC-Setup-1.0.1-x64.exe` | Most PCs (64-bit Windows) |
-| `V2rayNg-PC-Setup-1.0.1-x86.exe` | Older PCs (32-bit Windows) |
+| `V2rayNg-PC-Setup-1.0.2-x64.exe` | Most PCs (64-bit Windows) |
+| `V2rayNg-PC-Setup-1.0.2-x86.exe` | Older PCs (32-bit Windows) |
 
 </div>
 
@@ -66,7 +66,7 @@ Version **1.0.1** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 </div>
 
-نسخه **1.0.1** نرم‌افزار V2rayNg PC — همان کلاینت **v2rayNG** اندروید که برای ویندوز پورت شده، با همان رابط کاربری و همان قابلیت‌ها، به‌همراه حالت TUN، سیستم پروکسی، تست سخت‌گیرانه پینگ، نمایش آی‌پی و پرچم کشورها، ۸ زبان و آخرین نسخه هسته **Xray**.
+نسخه **1.0.2** نرم‌افزار V2rayNg PC — همان کلاینت **v2rayNG** اندروید که برای ویندوز پورت شده، با همان رابط کاربری و همان قابلیت‌ها، به‌همراه حالت TUN، سیستم پروکسی، تست سخت‌گیرانه پینگ، نمایش آی‌پی و پرچم کشورها، ۸ زبان و آخرین نسخه هسته **Xray**.
 
 <div align="center">
 
@@ -99,8 +99,8 @@ Version **1.0.1** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 | فایل | مناسب برای |
 | :---: | :---: |
-| `V2rayNg-PC-Setup-1.0.1-x64.exe` | اکثر سیستم‌ها (ویندوز ۶۴ بیتی) |
-| `V2rayNg-PC-Setup-1.0.1-x86.exe` | سیستم‌های قدیمی‌تر (ویندوز ۳۲ بیتی) |
+| `V2rayNg-PC-Setup-1.0.2-x64.exe` | اکثر سیستم‌ها (ویندوز ۶۴ بیتی) |
+| `V2rayNg-PC-Setup-1.0.2-x86.exe` | سیستم‌های قدیمی‌تر (ویندوز ۳۲ بیتی) |
 
 </div>
 
@@ -114,7 +114,7 @@ Version **1.0.1** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 </div>
 
-Версия **1.0.1** программы V2rayNg PC — клиент **v2rayNG** для Android, портированный на Windows: тот же интерфейс и те же возможности, плюс режим TUN, системный прокси, строгая проверка пинга, отображение IP и флагов стран, 8 языков и последняя версия ядра **Xray**.
+Версия **1.0.2** программы V2rayNg PC — клиент **v2rayNG** для Android, портированный на Windows: тот же интерфейс и те же возможности, плюс режим TUN, системный прокси, строгая проверка пинга, отображение IP и флагов стран, 8 языков и последняя версия ядра **Xray**.
 
 <div align="center">
 
@@ -147,8 +147,8 @@ Version **1.0.1** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 | Файл | Для чего |
 | :---: | :---: |
-| `V2rayNg-PC-Setup-1.0.1-x64.exe` | Большинство ПК (64‑бит Windows) |
-| `V2rayNg-PC-Setup-1.0.1-x86.exe` | Более старые ПК (32‑бит Windows) |
+| `V2rayNg-PC-Setup-1.0.2-x64.exe` | Большинство ПК (64‑бит Windows) |
+| `V2rayNg-PC-Setup-1.0.2-x86.exe` | Более старые ПК (32‑бит Windows) |
 
 </div>
 
@@ -162,7 +162,7 @@ Version **1.0.1** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 </div>
 
-**V2rayNg PC 1.0.1** —— 将 Android 版 **v2rayNG** 客户端移植到 Windows：界面与功能完全一致，并新增 TUN 模式、系统代理、严格延迟测试、IP 与国家旗帜显示、8 种语言以及最新版 **Xray** 核心。
+**V2rayNg PC 1.0.2** —— 将 Android 版 **v2rayNG** 客户端移植到 Windows：界面与功能完全一致，并新增 TUN 模式、系统代理、严格延迟测试、IP 与国家旗帜显示、8 种语言以及最新版 **Xray** 核心。
 
 <div align="center">
 
@@ -195,8 +195,8 @@ Version **1.0.1** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 | 文件 | 适用设备 |
 | :---: | :---: |
-| `V2rayNg-PC-Setup-1.0.1-x64.exe` | 多数电脑（64 位 Windows） |
-| `V2rayNg-PC-Setup-1.0.1-x86.exe` | 较旧电脑（32 位 Windows） |
+| `V2rayNg-PC-Setup-1.0.2-x64.exe` | 多数电脑（64 位 Windows） |
+| `V2rayNg-PC-Setup-1.0.2-x86.exe` | 较旧电脑（32 位 Windows） |
 
 </div>
 

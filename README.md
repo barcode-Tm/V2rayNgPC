@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="V2rayNg PC" width="860">
+<img src="assets/v2rayngpc-banner.png" alt="V2rayNg PC" width="860">
 
 [English](#english) | [فارسی](#فارسی) | [Русский](#русский) | [中文](#中文)
 
 # V2rayNg PC
 
-**Version 1.0.1 · Powered by [Barcode_Tm](https://github.com/barcode-Tm)**
+**Version 1.0.2 · Powered by [Barcode_Tm](https://github.com/barcode-Tm)**
 
 </div>
 
@@ -59,14 +59,14 @@ That is exactly why we ported the Android version of this app to Windows under t
 
 </div>
 
-Windows installers for version **1.0.1** are published under [Releases](https://github.com/barcode-Tm/V2rayNgPC/releases/latest). Click a file name to start the download directly:
+Windows installers for version **1.0.2** are published under [Releases](https://github.com/barcode-Tm/V2rayNgPC/releases/latest). Click a file name to start the download directly:
 
 <div align="center">
 
 | File | Best for |
 | :---: | :---: |
-| [`V2rayNg-PC-Setup-1.0.1-x64.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.1/V2rayNg-PC-Setup-1.0.1-x64.exe) | Most PCs (64-bit Windows) |
-| [`V2rayNg-PC-Setup-1.0.1-x86.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.1/V2rayNg-PC-Setup-1.0.1-x86.exe) | Older PCs (32-bit Windows) |
+| [`V2rayNg-PC-Setup-1.0.2-x64.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x64.exe) | Most PCs (64-bit Windows) |
+| [`V2rayNg-PC-Setup-1.0.2-x86.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x86.exe) | Older PCs (32-bit Windows) |
 
 </div>
 
@@ -120,14 +120,14 @@ Windows installers for version **1.0.1** are published under [Releases](https://
 
 </div>
 
-فایل‌های نصب ویندوز نسخه **1.0.1** در بخش [Releases](https://github.com/barcode-Tm/V2rayNgPC/releases/latest) قرار می‌گیرند. روی نام فایل بزنید تا دانلود مستقیم شروع شود:
+فایل‌های نصب ویندوز نسخه **1.0.2** در بخش [Releases](https://github.com/barcode-Tm/V2rayNgPC/releases/latest) قرار می‌گیرند. روی نام فایل بزنید تا دانلود مستقیم شروع شود:
 
 <div align="center">
 
 | فایل | مناسب برای |
 | :---: | :---: |
-| [`V2rayNg-PC-Setup-1.0.1-x64.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.1/V2rayNg-PC-Setup-1.0.1-x64.exe) | اکثر سیستم‌ها (ویندوز ۶۴ بیتی) |
-| [`V2rayNg-PC-Setup-1.0.1-x86.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.1/V2rayNg-PC-Setup-1.0.1-x86.exe) | سیستم‌های قدیمی‌تر (ویندوز ۳۲ بیتی) |
+| [`V2rayNg-PC-Setup-1.0.2-x64.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x64.exe) | اکثر سیستم‌ها (ویندوز ۶۴ بیتی) |
+| [`V2rayNg-PC-Setup-1.0.2-x86.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x86.exe) | سیستم‌های قدیمی‌تر (ویندوز ۳۲ بیتی) |
 
 </div>
 
@@ -182,14 +182,14 @@ Windows installers for version **1.0.1** are published under [Releases](https://
 
 </div>
 
-Установщики для Windows версии **1.0.1** публикуются в разделе [Releases](https://github.com/barcode-Tm/V2rayNgPC/releases/latest). Нажмите на имя файла, чтобы начать загрузку:
+Установщики для Windows версии **1.0.2** публикуются в разделе [Releases](https://github.com/barcode-Tm/V2rayNgPC/releases/latest). Нажмите на имя файла, чтобы начать загрузку:
 
 <div align="center">
 
 | Файл | Для чего |
 | :---: | :---: |
-| [`V2rayNg-PC-Setup-1.0.1-x64.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.1/V2rayNg-PC-Setup-1.0.1-x64.exe) | Большинство ПК (64‑бит Windows) |
-| [`V2rayNg-PC-Setup-1.0.1-x86.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.1/V2rayNg-PC-Setup-1.0.1-x86.exe) | Более старые ПК (32‑бит Windows) |
+| [`V2rayNg-PC-Setup-1.0.2-x64.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x64.exe) | Большинство ПК (64‑бит Windows) |
+| [`V2rayNg-PC-Setup-1.0.2-x86.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x86.exe) | Более старые ПК (32‑бит Windows) |
 
 </div>
 
@@ -242,14 +242,14 @@ Windows installers for version **1.0.1** are published under [Releases](https://
 
 </div>
 
-版本 **1.0.1** 的 Windows 安装包发布于 [Releases](https://github.com/barcode-Tm/V2rayNgPC/releases/latest) 页面。点击文件名即可直接开始下载：
+版本 **1.0.2** 的 Windows 安装包发布于 [Releases](https://github.com/barcode-Tm/V2rayNgPC/releases/latest) 页面。点击文件名即可直接开始下载：
 
 <div align="center">
 
 | 文件 | 适用设备 |
 | :---: | :---: |
-| [`V2rayNg-PC-Setup-1.0.1-x64.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.1/V2rayNg-PC-Setup-1.0.1-x64.exe) | 多数电脑（64 位 Windows） |
-| [`V2rayNg-PC-Setup-1.0.1-x86.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.1/V2rayNg-PC-Setup-1.0.1-x86.exe) | 较旧电脑（32 位 Windows） |
+| [`V2rayNg-PC-Setup-1.0.2-x64.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x64.exe) | 多数电脑（64 位 Windows） |
+| [`V2rayNg-PC-Setup-1.0.2-x86.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x86.exe) | 较旧电脑（32 位 Windows） |
 
 </div>
 
