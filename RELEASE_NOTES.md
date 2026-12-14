@@ -34,27 +34,6 @@ Version **1.0.2** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 <div align="center">
 
-#### 💎 Features
-
-</div>
-
-- ⏺ **TUN** connection support (system-wide tunneling)
-- ⏺ System proxy and internal proxy support
-- ⏺ Strict ping test mode
-- ⏺ IP address and country flag display
-- ⏺ **8 different languages**, including Persian
-- ⏺ Every feature and the interface exactly like the Android version
-- ⏺ Uses the latest version of the **Xray** core
-- ⏺ **Mieru** protocol support
-- ⏺ Quick ping test button added to the header
-- ⏺ Built-in update as soon as a new version is released
-- ⏺ Fast installation, plus fast and smart uninstall
-- ⏺ Full support for plain configs, JSON configs and subscription links
-- ⏺ Adding a config exactly like the Android version
-- ⏺ And more...
-
-<div align="center">
-
 #### ⬇️ Files
 
 </div>
@@ -91,27 +70,6 @@ Version **1.0.2** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 - ⚜️ هماهنگ‌سازی رابط کاربری با نسخه جدید **V2rayNg** اندروید
 - ⚜️ افزایش **۳ برابری** سرعت اتصال در حالت **TUN**
 - ⚜️ و...
-
-<div align="center">
-
-#### 💎 قابلیت‌ها
-
-</div>
-
-- ⏺ قابلیت اتصال **TUN** (تونل کردن کل سیستم)
-- ⏺ قابلیت سیستم پروکسی و پروکسی داخلی
-- ⏺ حالت تست سخت‌گیرانه پینگ
-- ⏺ نمایش آی‌پی و پرچم کشورها
-- ⏺ دارای **۸ زبان** مختلف از جمله فارسی
-- ⏺ دارای تمامیه قابلیت‌ها و رابط کاربری دقیقاً مشابه نسخه اندروید
-- ⏺ استفاده از آخرین نسخه هسته **Xray**
-- ⏺ پشتیبانی از پروتکل **Mieru**
-- ⏺ اضافه شدن دکمه تست سریع پینگ در هدر
-- ⏺ دارای آپدیت داخلی در صورت انتشار نسخه جدید
-- ⏺ نصب سریع و uninstall سریع و هوشمند
-- ⏺ پشتیبانی کامل از کانفیگ‌های عادی و جیسون و لینک ساب
-- ⏺ نحوه اد کردن کانفیگ دقیقاً مشابه نسخه اندروید
-- ⏺ و...
 
 <div align="center">
 
@@ -154,27 +112,6 @@ Version **1.0.2** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 <div align="center">
 
-#### 💎 Возможности
-
-</div>
-
-- ⏺ Поддержка подключения **TUN** (туннелирование всей системы)
-- ⏺ Системный прокси и внутренний прокси
-- ⏺ Строгий режим проверки пинга
-- ⏺ Отображение IP‑адреса и флагов стран
-- ⏺ **8 языков**, включая персидский
-- ⏺ Все возможности и интерфейс точно как в версии для Android
-- ⏺ Использование последней версии ядра **Xray**
-- ⏺ Поддержка протокола **Mieru**
-- ⏺ Кнопка быстрой проверки пинга в заголовке
-- ⏺ Встроенное обновление при выходе новой версии
-- ⏺ Быстрая установка и быстрая умная деинсталляция
-- ⏺ Полная поддержка обычных конфигов, JSON‑конфигов и ссылок‑подписок
-- ⏺ Добавление конфига точно как в версии для Android
-- ⏺ И многое другое...
-
-<div align="center">
-
 #### ⬇️ Файлы
 
 </div>
@@ -211,27 +148,6 @@ Version **1.0.2** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 - ⚜️ 界面与新版 **V2rayNg** Android 版本同步
 - ⚜️ **TUN** 模式连接速度提升至 **3 倍**
 - ⚜️ 以及更多……
-
-<div align="center">
-
-#### 💎 功能特性
-
-</div>
-
-- ⏺ 支持 **TUN** 连接（整机隧道）
-- ⏺ 系统代理与内部代理
-- ⏺ 严格延迟测试模式
-- ⏺ 显示 IP 地址与国家旗帜
-- ⏺ 支持包括波斯语在内的 **8 种语言**
-- ⏺ 功能与界面与 Android 版本完全一致
-- ⏺ 使用最新版本的 **Xray** 核心
-- ⏺ 支持 **Mieru** 协议
-- ⏺ 顶栏新增快速延迟测试按钮
-- ⏺ 新版本发布时支持应用内更新
-- ⏺ 快速安装，快速且智能的卸载
-- ⏺ 完整支持普通配置、JSON 配置与订阅链接
-- ⏺ 添加配置的方式与 Android 版本完全一致
-- ⏺ 以及更多……
 
 <div align="center">
 
