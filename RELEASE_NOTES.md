@@ -51,6 +51,8 @@ Version **1.0.2** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 ---
 
+<div dir="rtl">
+
 <div align="center">
 
 ### 🇮🇷 فارسی
@@ -87,6 +89,8 @@ Version **1.0.2** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 </div>
 
 > ⚠️ توسعه‌دهندگان این نسخه هیچ ربطی به توسعه‌دهندگان نسخه اندروید ندارند.
+
+</div>
 
 ---
 
