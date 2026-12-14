@@ -8,7 +8,7 @@
 
 **Version 1.0.2 · Powered by [Barcode_Tm](https://github.com/barcode-Tm)**
 
-<img src="assets/screenshot-01.png" width="26%" alt="V2rayNg PC screenshot 1"> <img src="assets/screenshot-02.png" width="26%" alt="V2rayNg PC screenshot 2"> <img src="assets/screenshot-03.png" width="26%" alt="V2rayNg PC screenshot 3">
+<img src="assets/screenshot-01.png" width="30%" alt="V2rayNg PC screenshot 1"> <img src="assets/screenshot-02.png" width="30%" alt="V2rayNg PC screenshot 2"> <img src="assets/screenshot-03.png" width="30%" alt="V2rayNg PC screenshot 3">
 
 </div>
 
