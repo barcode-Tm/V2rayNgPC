@@ -42,8 +42,8 @@ Version **1.0.2** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 | File | Best for |
 | :---: | :---: |
-| `V2rayNg-PC-Setup-1.0.2-x64.exe` | Most PCs (64-bit Windows) |
-| `V2rayNg-PC-Setup-1.0.2-x32.exe` | Older PCs (32-bit Windows) |
+| [`V2rayNg-PC-Setup-1.0.2-x64.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x64.exe) | Most PCs (64-bit Windows) |
+| [`V2rayNg-PC-Setup-1.0.2-x32.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x32.exe) | Older PCs (32-bit Windows) |
 
 </div>
 
@@ -81,8 +81,8 @@ Version **1.0.2** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 | فایل | مناسب برای |
 | :---: | :---: |
-| `V2rayNg-PC-Setup-1.0.2-x64.exe` | اکثر سیستم‌ها (ویندوز ۶۴ بیتی) |
-| `V2rayNg-PC-Setup-1.0.2-x32.exe` | سیستم‌های قدیمی‌تر (ویندوز ۳۲ بیتی) |
+| [`V2rayNg-PC-Setup-1.0.2-x64.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x64.exe) | اکثر سیستم‌ها (ویندوز ۶۴ بیتی) |
+| [`V2rayNg-PC-Setup-1.0.2-x32.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x32.exe) | سیستم‌های قدیمی‌تر (ویندوز ۳۲ بیتی) |
 
 </div>
 
@@ -120,8 +120,8 @@ Version **1.0.2** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 | Файл | Для чего |
 | :---: | :---: |
-| `V2rayNg-PC-Setup-1.0.2-x64.exe` | Большинство ПК (64‑бит Windows) |
-| `V2rayNg-PC-Setup-1.0.2-x32.exe` | Более старые ПК (32‑бит Windows) |
+| [`V2rayNg-PC-Setup-1.0.2-x64.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x64.exe) | Большинство ПК (64‑бит Windows) |
+| [`V2rayNg-PC-Setup-1.0.2-x32.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x32.exe) | Более старые ПК (32‑бит Windows) |
 
 </div>
 
@@ -159,8 +159,8 @@ Version **1.0.2** of V2rayNg PC — the Android **v2rayNG** client ported to Win
 
 | 文件 | 适用设备 |
 | :---: | :---: |
-| `V2rayNg-PC-Setup-1.0.2-x64.exe` | 多数电脑（64 位 Windows） |
-| `V2rayNg-PC-Setup-1.0.2-x32.exe` | 较旧电脑（32 位 Windows） |
+| [`V2rayNg-PC-Setup-1.0.2-x64.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x64.exe) | 多数电脑（64 位 Windows） |
+| [`V2rayNg-PC-Setup-1.0.2-x32.exe`](https://github.com/barcode-Tm/V2rayNgPC/releases/download/v1.0.2/V2rayNg-PC-Setup-1.0.2-x32.exe) | 较旧电脑（32 位 Windows） |
 
 </div>
 
